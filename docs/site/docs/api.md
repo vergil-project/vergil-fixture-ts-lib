@@ -248,6 +248,24 @@ countWord("the cat saw the  dog", "the"); // 2
 countWord("the cat", "dog"); // 0
 ```
 
+### `containsWord`
+
+```ts
+function containsWord(text: string, word: string): boolean;
+```
+
+Whether `word` occurs among the whitespace-separated words of `text`. Words are
+compared exactly and whole, so neither `"The"` nor `"then"` counts as `"the"`.
+It gives `false` for blank text, and throws a `RangeError` when `word` is empty
+or contains whitespace.
+
+```ts
+import { containsWord } from "vergil-fixture-ts-lib";
+
+containsWord("the cat saw the  dog", "the"); // true
+containsWord("the cat", "dog"); // false
+```
+
 ### `wordLengths`
 
 ```ts
