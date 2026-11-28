@@ -33,7 +33,10 @@ release and the docs site. The fixture exercises:
 
 Its public API is made up of the functions `greet`, `parseGreeting`,
 `renderGreeting`, `wordCount`, `initials`, `reverseWords`, `longestWord`,
-`uniqueWords`, `toSlug` and `toIdentifier`, plus the `Greeting` type and the `GreetingError` class.
+`shortestWord`, `uniqueWords`, `repeatedWords`, `capitalizeWords`,
+`truncateWords`, `countWord`, `containsWord`, `wordLengths`, `firstWord`,
+`lastWord`, `averageWordLength`, `toSlug` and `toIdentifier`, plus the
+`Greeting` and `GreetingErrorKind` types and the `GreetingError` class.
 
 ## Getting Started
 
