@@ -621,6 +621,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#containsword" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        containsWord
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#wordlengths" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -909,6 +920,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#containsword" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        containsWord
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#wordlengths" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1159,6 +1181,18 @@ when <code>word</code> is empty or contains whitespace.</p>
 
 <span class="nx">countWord</span><span class="p">(</span><span class="s2">"the cat saw the  dog"</span><span class="p">,</span><span class="w"> </span><span class="s2">"the"</span><span class="p">);</span><span class="w"> </span><span class="c1">// 2</span>
 <span class="nx">countWord</span><span class="p">(</span><span class="s2">"the cat"</span><span class="p">,</span><span class="w"> </span><span class="s2">"dog"</span><span class="p">);</span><span class="w"> </span><span class="c1">// 0</span>
+</code></pre></div>
+<h3 id="containsword"><code>containsWord</code><a class="headerlink" href="#containsword" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="kd">function</span><span class="w"> </span><span class="nx">containsWord</span><span class="p">(</span><span class="nx">text</span><span class="o">:</span><span class="w"> </span><span class="kt">string</span><span class="p">,</span><span class="w"> </span><span class="nx">word</span><span class="o">:</span><span class="w"> </span><span class="kt">string</span><span class="p">)</span><span class="o">:</span><span class="w"> </span><span class="kt">boolean</span><span class="p">;</span>
+</code></pre></div>
+<p>Whether <code>word</code> occurs among the whitespace-separated words of <code>text</code>. Words are
+compared exactly and whole, so neither <code>"The"</code> nor <code>"then"</code> counts as <code>"the"</code>.
+It gives <code>false</code> for blank text, and throws a <code>RangeError</code> when <code>word</code> is empty
+or contains whitespace.</p>
+<div class="highlight"><pre><span></span><code><span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">containsWord</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s2">"vergil-fixture-ts-lib"</span><span class="p">;</span>
+
+<span class="nx">containsWord</span><span class="p">(</span><span class="s2">"the cat saw the  dog"</span><span class="p">,</span><span class="w"> </span><span class="s2">"the"</span><span class="p">);</span><span class="w"> </span><span class="c1">// true</span>
+<span class="nx">containsWord</span><span class="p">(</span><span class="s2">"the cat"</span><span class="p">,</span><span class="w"> </span><span class="s2">"dog"</span><span class="p">);</span><span class="w"> </span><span class="c1">// false</span>
 </code></pre></div>
 <h3 id="wordlengths"><code>wordLengths</code><a class="headerlink" href="#wordlengths" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code><span class="kd">function</span><span class="w"> </span><span class="nx">wordLengths</span><span class="p">(</span><span class="nx">text</span><span class="o">:</span><span class="w"> </span><span class="kt">string</span><span class="p">)</span><span class="o">:</span><span class="w"> </span><span class="kt">number</span><span class="p">[];</span>
