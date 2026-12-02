@@ -16,7 +16,7 @@ Vergil TypeScript library. Why it exists and how it is used are set out in the
 
 ## Status
 
-A test fixture. It is never published to npm.
+A test fixture. It is never published to npm. This line was added by the coordinated release probe (vergil-project/vergil-tooling#5363).
 
 ## Overview
 
