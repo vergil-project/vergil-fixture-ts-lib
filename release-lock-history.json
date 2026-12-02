@@ -1,0 +1,8 @@
+{
+  "action": "break",
+  "actor": "human on Renegade",
+  "at": "2026-12-02T13:24:41Z",
+  "old": "{\n  \"broken_stage\": \"merge-release\",\n  \"health\": \"broken\",\n  \"heartbeat_at\": \"2026-12-02T12:46:57Z\",\n  \"holder_host\": \"Renegade\",\n  \"holder_identity\": \"wphillipmoore\",\n  \"stage\": \"merge-release\",\n  \"started_at\": \"2026-12-02T12:44:22Z\",\n  \"token\": \"092d1340ee3bb11bd4b343aecc3f6eca\",\n  \"tracking_issue\": \"vergil-project/vergil-fixture-ts-lib#121\",\n  \"version\": \"0.1.13\",\n  \"worktree\": \"/Users/pmoore/dev/projects/vergil-project/vergil-fixture-ts-lib/.worktrees/release-0.1.13\"\n}",
+  "rearmed": [],
+  "reason": "release 0.1.13 abandoned by hand: failed audit check needing a code fix (#123); no tool path, see vergil-project/.github#1983"
+}
