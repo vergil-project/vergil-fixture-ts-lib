@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.1.15] - 2026-12-04
+
+### Chores
+
+- sync the managed files with the released templates (#135)
+
+### Features
+
+- add isBlank and roll back flatted in the lockfile (#139)
+
 ## [0.1.14] - 2026-12-02
 
 ### Chores

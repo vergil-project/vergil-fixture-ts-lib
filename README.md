@@ -35,7 +35,7 @@ Its public API is made up of the functions `greet`, `parseGreeting`,
 `renderGreeting`, `wordCount`, `initials`, `reverseWords`, `longestWord`,
 `shortestWord`, `uniqueWords`, `repeatedWords`, `capitalizeWords`,
 `truncateWords`, `countWord`, `containsWord`, `wordLengths`, `firstWord`,
-`lastWord`, `averageWordLength`, `toSlug` and `toIdentifier`, plus the
+`lastWord`, `averageWordLength`, `toSlug`, `toIdentifier` and `isBlank`, plus the
 `Greeting` and `GreetingErrorKind` types and the `GreetingError` class.
 
 ## Getting Started

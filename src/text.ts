@@ -226,3 +226,14 @@ export function toSlug(text: string): string {
 export function toIdentifier(text: string): string {
   return camelCase(text);
 }
+
+/**
+ * Whether `text` has no whitespace-separated words, so it is empty or only
+ * whitespace.
+ *
+ * @example
+ * isBlank("  \t\n"); // true
+ */
+export function isBlank(text: string): boolean {
+  return words(text).length === 0;
+}
