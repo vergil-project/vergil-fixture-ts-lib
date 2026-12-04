@@ -362,3 +362,19 @@ import { toIdentifier } from "vergil-fixture-ts-lib";
 toIdentifier("word count"); // "wordCount"
 toIdentifier("reverse-words"); // "reverseWords"
 ```
+
+### `isBlank`
+
+```ts
+function isBlank(text: string): boolean;
+```
+
+Whether `text` has no whitespace-separated words, so it is empty or only
+whitespace.
+
+```ts
+import { isBlank } from "vergil-fixture-ts-lib";
+
+isBlank("  \t\n"); // true
+isBlank(" the "); // false
+```
