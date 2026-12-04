@@ -197,6 +197,7 @@
     GitHub
   </div>
 </a>
+<a class="vrg-hub-link" href="https://vergil-project.github.io/docs/">Vergil project docs</a>
       </div>
     
   </nav>
@@ -313,6 +314,7 @@
     GitHub
   </div>
 </a>
+<a class="vrg-hub-link" href="https://vergil-project.github.io/docs/">Vergil project docs</a>
     </div>
   
   <ul class="md-nav__list" data-md-scrollfix>
@@ -697,6 +699,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#isblank" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        isBlank
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -996,6 +1009,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#isblank" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        isBlank
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -1254,6 +1278,16 @@ Plane counts once. For blank text it gives <code>0</code>.</p>
 
 <span class="nx">toIdentifier</span><span class="p">(</span><span class="s2">"word count"</span><span class="p">);</span><span class="w"> </span><span class="c1">// "wordCount"</span>
 <span class="nx">toIdentifier</span><span class="p">(</span><span class="s2">"reverse-words"</span><span class="p">);</span><span class="w"> </span><span class="c1">// "reverseWords"</span>
+</code></pre></div>
+<h3 id="isblank"><code>isBlank</code><a class="headerlink" href="#isblank" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="kd">function</span><span class="w"> </span><span class="nx">isBlank</span><span class="p">(</span><span class="nx">text</span><span class="o">:</span><span class="w"> </span><span class="kt">string</span><span class="p">)</span><span class="o">:</span><span class="w"> </span><span class="kt">boolean</span><span class="p">;</span>
+</code></pre></div>
+<p>Whether <code>text</code> has no whitespace-separated words, so it is empty or only
+whitespace.</p>
+<div class="highlight"><pre><span></span><code><span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">isBlank</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s2">"vergil-fixture-ts-lib"</span><span class="p">;</span>
+
+<span class="nx">isBlank</span><span class="p">(</span><span class="s2">"  \t\n"</span><span class="p">);</span><span class="w"> </span><span class="c1">// true</span>
+<span class="nx">isBlank</span><span class="p">(</span><span class="s2">" the "</span><span class="p">);</span><span class="w"> </span><span class="c1">// false</span>
 </code></pre></div>
 
 
