@@ -11,6 +11,7 @@ export {
   countWord,
   firstWord,
   initials,
+  isBlank,
   lastWord,
   longestWord,
   repeatedWords,

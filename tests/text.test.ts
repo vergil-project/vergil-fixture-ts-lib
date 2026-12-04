@@ -7,6 +7,7 @@ import {
   countWord,
   firstWord,
   initials,
+  isBlank,
   lastWord,
   longestWord,
   repeatedWords,
@@ -235,6 +236,19 @@ describe("firstWord", () => {
   it("gives nothing for blank text", () => {
     expect(firstWord("")).toBe("");
     expect(firstWord("   ")).toBe("");
+  });
+});
+
+describe("isBlank", () => {
+  it("is false when the text has a word", () => {
+    expect(isBlank("the quick  brown fox")).toBe(false);
+    expect(isBlank(" \tone ")).toBe(false);
+  });
+
+  it("is true for empty text and for text of only whitespace", () => {
+    expect(isBlank("")).toBe(true);
+    expect(isBlank("   ")).toBe(true);
+    expect(isBlank("\t\n ")).toBe(true);
   });
 });
 
