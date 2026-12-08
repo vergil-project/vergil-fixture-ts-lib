@@ -244,7 +244,7 @@ export function isBlank(text: string): boolean {
  * blank text.
  *
  * @example
- * isPalindrome("A man, a plan, a canal: Panama"); // true
+ * isPalindrome("A man a plan a canal Panama"); // true
  */
 export function isPalindrome(text: string): boolean {
   const characters = Array.from(text.replace(/\s/gu, "").toLowerCase());

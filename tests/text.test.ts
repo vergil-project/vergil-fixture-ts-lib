@@ -255,14 +255,15 @@ describe("isBlank", () => {
 
 describe("isPalindrome", () => {
   it("is true when the non-whitespace characters read the same both ways", () => {
-    expect(isPalindrome("A man, a plan, a canal: Panama")).toBe(true);
+    expect(isPalindrome("A man a plan a canal Panama")).toBe(true);
     expect(isPalindrome("abba")).toBe(true);
     expect(isPalindrome("a b a")).toBe(true);
   });
 
-  it("is false when they do not", () => {
+  it("is false when they do not, punctuation included", () => {
     expect(isPalindrome("race a car")).toBe(false);
     expect(isPalindrome("ab")).toBe(false);
+    expect(isPalindrome("a,a,")).toBe(false);
   });
 
   it("compares characters by code point, not UTF-16 code unit", () => {
