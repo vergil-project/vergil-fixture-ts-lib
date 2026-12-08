@@ -12,6 +12,7 @@ export {
   firstWord,
   initials,
   isBlank,
+  isPalindrome,
   lastWord,
   longestWord,
   repeatedWords,

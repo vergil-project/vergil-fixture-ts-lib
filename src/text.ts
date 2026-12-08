@@ -237,3 +237,16 @@ export function toIdentifier(text: string): string {
 export function isBlank(text: string): boolean {
   return words(text).length === 0;
 }
+
+/**
+ * Whether the non-whitespace characters of `text`, compared case-insensitively
+ * (lower-cased) by code point, read the same forwards and backwards; `true` for
+ * blank text.
+ *
+ * @example
+ * isPalindrome("A man, a plan, a canal: Panama"); // true
+ */
+export function isPalindrome(text: string): boolean {
+  const characters = Array.from(text.replace(/\s/gu, "").toLowerCase());
+  return characters.every((character, index) => character === characters.at(-1 - index));
+}
