@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.1.16] - 2026-12-08
+
+### Chores
+
+- npm update
+
+### Features
+
+- add isPalindrome and roll back brace-expansion in the lockfile (#144)
+
 ## [0.1.15] - 2026-12-04
 
 ### Chores
